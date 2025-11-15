@@ -1,0 +1,76 @@
+body{
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    background-color: #ffffff;
+    max-width: 450px;
+    width:100%;
+    border-radius: 8px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.2);
+}
+
+.container:hover{
+    scale: 1.01;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align: center;
+}
+
+.form-group label{
+    display: block;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom: 5px;
+    margin-left: 20px;
+}
+
+.form-group input{
+    margin-bottom: 20px;
+    width:90%;
+    margin-left: 20px;
+    height: 35px;
+    border-radius: 6px;
+}
+
+.blue-btn{
+    background-color: #2979FF;
+    margin-top: 10px;
+    border-radius: 5px;
+    padding: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    margin-left: 22px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border: none;
+    color:#fff;
+    width: 90%;
+    text-align: center;
+}
+
+.blue-btn:hover{
+    background-color: #448AFF;
+    color:#fff;
+    scale: 1.05;
+}
+
+p{
+    text-align: center;
+    display: block;
+    font-size: 1.1rem;
+}
+
+input{
+    border: none;
+    background-color: #f5f5f5;
+}
+
+#result1, #result{
+    content-visibility: hidden;
+}
